@@ -1,0 +1,307 @@
+/* Requirement 6: External CSS Control */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    color: #f4f4f4;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Requirement 8: Consistent Navigation */
+nav {
+    background-color: #2c3e50;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 3px solid #3498db;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover { color: #3498db; }
+
+/* Main Content Layout */
+main {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Requirement 4: Box Model and Positioning */
+.hero-image {
+    width: 300px;
+    padding: 15px;
+    border: 8px solid #3498db;
+    margin: 20px;
+    float: right; /* Positioning Requirement */
+    border-radius: 10px;
+}
+
+/* Page Specific Image Adjustment */
+.form-hero {
+    float: none;
+    width: 250px;
+}
+
+.summary-hero {
+    float: none;
+    width: 200px;
+}
+
+/* Requirement 5: Table Styling */
+.visible-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.visible-table th, .visible-table td {
+    border: 2px solid #3498db; /* Visible Borders Requirement */
+    padding: 12px;
+    text-align: left;
+}
+
+.invisible-table {
+    width: 100%;
+    border: none; /* Invisible Borders Requirement */
+    border-collapse: collapse;
+}
+
+/* Requirement 18: Layout Table Specifics */
+.invisible-table td {
+    padding: 20px;
+    vertical-align: top;
+}
+
+.home-text-cell {
+    padding: 50px;
+}
+
+.summary-cell {
+    background-color: #2c3e50;
+    border-radius: 10px;
+}
+
+.form-cell {
+    background-color: #2c3e50;
+    border-radius: 10px;
+}
+
+.contact-left {
+    width: 40%;
+    padding-right: 20px;
+}
+
+.contact-right {
+    width: 60%;
+    border-left: 1px solid #3498db;
+    padding-left: 20px;
+}
+
+/* Requirement 4: Rollover Effect */
+.rollover-btn {
+    transition: transform 0.3s, filter 0.3s;
+    cursor: pointer;
+}
+
+.rollover-btn:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+/* Form Elements */
+input[type="text"] {
+    width: 90%;
+    margin-bottom: 10px;
+}
+
+.btn-submit {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Footer and Horizontal Rules */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+hr {
+    border: 1px solid #3498db;
+    margin: 30px 0;
+}
+/* Layout specifically for the homepage invisible table */
+.home-layout {
+    margin-top: 50px;
+    width: 100%;
+}
+
+.home-intro {
+    width: 55%;
+    padding-right: 40px;
+    vertical-align: middle;
+}
+
+.home-intro h1 {
+    color: #3498db;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.home-media {
+    width: 45%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Requirement 4: Box Model (Border, Padding, Margin) and Positioning */
+.home-hero {
+    float: none; /* Centered positioning within the table cell */
+    display: inline-block;
+    border: 5px solid #3498db; /* Border */
+    padding: 15px;              /* Padding */
+    margin: 10px;               /* Margin */
+    background-color: #2c3e50;
+    max-width: 100%;
+    height: auto;
+}
+.action-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+/* Use your existing btn-submit and rollover-btn classes 
+   to maintain consistent styling on the new button */
+   /* Requirement 4: Box Model and Positioning */
+.rollover-image {
+    transition: opacity 0.3s ease-in-out, filter 0.3s ease-in-out;
+    border: 5px solid #3498db; /* Box Model: Border */
+    padding: 10px;              /* Box Model: Padding */
+    margin: 15px;               /* Box Model: Margin */
+    background-color: #2c3e50;
+    cursor: pointer;
+}
+
+/* Requirement 4: Rollover Image Effect */
+.rollover-image:hover {
+    filter: brightness(1.5) sepia(0.5); /* Visual change on hover */
+    opacity: 0.8;
+}
+/* Layout specifically for the 3-column summary invisible table */
+.summary-layout {
+    width: 100%;
+    margin-bottom: 40px;
+    border-spacing: 15px; /* Adds space between the summary boxes */
+    border-collapse: separate;
+}
+
+.summary-cell {
+    background-color: #2c3e50;
+    border-radius: 10px;
+    width: 33.33%;
+    padding: 20px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.summary-cell h3 {
+    color: #3498db;
+    margin-top: 0;
+    border-bottom: 1px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* Requirement 5: Visible Borders for Data Table */
+.visible-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.visible-table th, .visible-table td {
+    border: 2px solid #3498db; 
+    padding: 12px;
+}
+.submission-links {
+    margin-top: 20px;
+}
+
+.submission-links a.btn-submit {
+    display: inline-block;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+/* --- Mobile Responsive Styles --- */
+
+@media screen and (max-width: 768px) {
+    /* Stack the Navigation links vertically */
+    nav {
+        display: flex;
+        flex-direction: column;
+        padding: 0.5rem;
+    }
+
+    nav a {
+        margin: 5px 0;
+        padding: 10px;
+        background-color: #34495e;
+        border-radius: 5px;
+    }
+
+    /* Force Invisible Layout Tables to stack rows */
+    .invisible-table, .summary-layout, .invisible-table tr, .invisible-table td {
+        display: block;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .invisible-table td {
+        padding: 10px 0;
+        border-left: none !important; /* Removes dividers on contact page */
+    }
+
+    /* Make images responsive and remove floats */
+    .hero-image, .home-hero, .form-hero {
+        float: none !important;
+        display: block;
+        margin: 20px auto !important;
+        width: 90% !important;
+        max-width: 300px;
+    }
+
+    /* Make Data Tables scrollable horizontally if too wide */
+    main {
+        padding: 15px;
+        overflow-x: hidden;
+    }
+
+    .visible-table {
+        display: block;
+        overflow-x: auto; /* Allows swiping left/right on the data table */
+        white-space: nowrap;
+    }
+
+    /* Adjust text sizes for smaller screens */
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.5rem; }
+    
+    .home-intro {
+        width: 100% !important;
+        padding-right: 0 !important;
+        text-align: center;
+    }
+}

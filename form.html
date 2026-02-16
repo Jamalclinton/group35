@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nexus Inventory | Add Item</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="inventory.html">Stock View</a>
+            <a href="form.html">Add Assets</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <table class="invisible-table">
+            <tr>
+                <td>
+                    <h2>Asset Registration</h2>
+                    <p>Use this form to add new items to the master inventory list.</p>
+                    <img src="Add Item .jpg" alt="Registration Icon" class="hero-image form-hero rollover-image">
+                </td>
+                <td class="form-cell">
+                    <form action="inventory_submission.html" method="get">
+                        <label for="sn">Serial Number:</label><br>
+                        <input type="text" id="sn" name="sn" required><br>
+                        
+                        <label for="mfg">Manufacturer:</label><br>
+                        <input type="text" id="mfg" name="mfg" required><br>
+
+                        <p><strong>Priority Level:</strong></p>
+                        <input type="radio" id="high" name="prio" value="high">
+                        <label for="high">High Priority</label><br>
+                        <input type="radio" id="low" name="prio" value="low" checked>
+                        <label for="low">Standard</label><br><br>
+
+                        <p><strong>Storage Requirements:</strong></p>
+                        <input type="checkbox" id="cold" name="req" value="cold">
+                        <label for="cold">Cold Storage</label><br>
+                        <input type="checkbox" id="haz" name="req" value="haz">
+                        <label for="haz">Hazardous Material</label><br><br>
+
+                        <input type="submit" value="Register Item" class="btn-submit">
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <footer> 
+        <p>&copy; 2026 INF 213D Group Project</p>
+    </footer>
+</body>
+</html>

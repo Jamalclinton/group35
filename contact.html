@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Nexus | Support</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="first" href="index.html">Home</a>
+            <a href="inventory.html">Inventory List</a>
+            <a href="form.html">Add Item</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <table class="invisible-table">
+                <tr>
+                    <td class="contact-left">
+                        <h3>Contact Details</h3>
+                        <p><strong>Email:</strong> support@nexus-inventory.com</p>
+                        <p><strong>Phone:</strong> +233 534 570 030</p>
+                        <hr>
+                        <p>Follow our updates on <a href="https://www.google.com" target="_blank">Google News</a></p>
+                    </td>
+                    <td class="contact-right">
+                        <h3>Send a Message</h3>
+                        <form action="contact_submission.html" method="get">
+                            <label for="fname">Full Name:</label><br>
+                            <input type="text" id="fname" name="fname" required><br>
+                            
+                            <label for="subject">Subject:</label><br>
+                            <input type="text" id="subject" name="subject" required><br><br>
+
+                            <strong>Urgency Level:</strong><br>
+                            <input type="radio" id="normal" name="urgency" value="Normal" checked>
+                            <label for="normal">Normal</label>
+                            <input type="radio" id="urgent" name="urgency" value="Urgent">
+                            <label for="urgent">Urgent</label><br><br>
+
+                            <strong>Department:</strong><br>
+                            <input type="checkbox" id="sales" name="dept" value="Sales">
+                            <label for="sales">Sales</label>
+                            <input type="checkbox" id="tech" name="dept" value="Tech">
+                            <label for="tech">Technical Support</label><br><br>
+
+                            <input type="submit" value="Submit Request" class="btn-submit">
+                        </form>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+    <footer> 
+        <p>&copy; 2026 INF 213D Group Project</p>
+    </footer>
+</body>
+</html>

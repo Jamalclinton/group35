@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nexus Inventory | Stock View</title> <link rel="stylesheet" href="styles.css"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <nav> <a href="index.html">Home</a>
+            <a href="inventory.html">Stock View</a>
+            <a href="form.html">Add Assets</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Warehouse Overview</h2>
+        
+        <table class="invisible-table summary-layout">
+            <tr>
+                <td class="summary-cell">
+                    <h3>Hardware</h3>
+                    <p><strong>Total:</strong> 5,000 units</p>
+                    <p><strong>Status:</strong> Active</p>
+                </td>
+                <td class="summary-cell">
+                    <h3>Mechanical</h3>
+                    <p><strong>Total:</strong> 1,200 units</p>
+                    <p><strong>Status:</strong> Active</p>
+                </td>
+                <td class="summary-cell">
+                    <h3>Technology</h3>
+                    <p><strong>Total:</strong> 450 units</p>
+                    <p><strong>Status:</strong> Low Stock</p>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h3>Detailed Asset List</h3>
+        <table class="visible-table">
+            <thead>
+                <tr>
+                    <th>Batch ID</th>
+                    <th>Asset Name</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>NX-901</td>
+                    <td>Titanium Screws</td>
+                    <td>Hardware</td>
+                    <td>5,000</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>NX-442</td>
+                    <td>Industrial Gaskets</td>
+                    <td>Mechanical</td>
+                    <td>1,200</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>NX-105</td>
+                    <td>Fiber Optic Cables</td>
+                    <td>Technology</td>
+                    <td>450</td>
+                    <td>Low Stock</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="action-footer">
+            <p>Need to record new arrivals?</p>
+            <form action="form.html">
+                <button type="submit" class="btn-submit rollover-btn">Add New Item</button> </form>
+        </div>
+    </main>
+
+    <footer> 
+        <p>&copy; 2026 INF 213D Group 9 Project</p> </footer>
+</body>
+</html>
